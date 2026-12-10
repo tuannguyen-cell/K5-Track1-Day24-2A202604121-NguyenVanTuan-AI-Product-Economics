@@ -20,11 +20,13 @@ Trần thử nghiệm 18 triệu đồng. Tổ vận hành bấm giờ trước 
 | NPV 24 tháng, kịch bản xấu | -113,8 triệu đồng | Sheet 5, D44 |
 | Tháng hết tiền, kịch bản xấu | 3 | Sheet 5, D47 |
 
+Ở kịch bản cơ sở, số dư tiền mặt thấp nhất còn 3,93 triệu đồng và đủ cho cả 24 tháng. Ở kịch bản xấu, tiền hết vào tháng 3 và mức thiếu hụt lớn nhất là 82,27 triệu đồng (sheet 5, C46:D47).
+
 Các số trên mô hình hóa dịch vụ nội bộ sau khi đạt Mức 2. Phí phân bổ thể hiện ngân sách của các tổ. Khi đánh giá lợi ích toàn đơn vị, dùng giờ công ở sheet 6; cộng hai NPV sẽ tính trùng giá trị.
 
 ## Slide 3 · Rủi ro
 
 Tổ dùng nhiều tạo 50,4% phí phân bổ. Nếu phí bình quân giảm 20%, NPV vẫn dương 285,1 triệu đồng nhưng dịch vụ thiếu tiền ngay tháng 3.
 
-- **NẾU** phí dưới 5,08 triệu đồng/tổ/tháng **TRONG** hai tháng liên tiếp trên toàn bộ tổ thử (ít nhất một tổ), **THÌ** hoãn mở tổ mới, hỏi lại nhu cầu và tính lại dòng tiền. **KHÔNG THÌ** không giảm đồng loạt đơn giá để kéo thêm tổ. Chủ sản phẩm soát hàng tuần; dưới 3,78 triệu là ngưỡng nguy.
-- Mốc ngày 60: nếu chi vượt 12 triệu, hoãn tuyển và cắt lượt lặp. Dừng lượt mới ngay khi xuất hiện lỗi nghiêm trọng hoặc chi chạm 18 triệu. Đến ngày 90, chỉ xét Mức 1 khi có ít nhất 600 ca, 0 lỗi nghiêm trọng, ≥95% hồ sơ đầy đủ và chi dưới trần.
+- NẾU phí bình quân dưới 5,08 triệu đồng/tổ/tháng TRONG hai tháng liên tiếp sau khi đạt Mức 2, với ít nhất bốn tổ hoạt động mỗi tháng (quy mô tham chiếu: ba tổ thường, một tổ dùng nhiều), THÌ hoãn mở tổ mới, kiểm tra cơ cấu sử dụng và tính lại dòng tiền. KHÔNG THÌ không giảm đồng loạt đơn giá để kéo thêm tổ. Dưới 3,78 triệu đồng/tổ/tháng là ngưỡng nguy.
+- Trong 90 ngày thử ở một tổ, trưởng vận hành ghi số ca đủ chuẩn, giờ công thực tế chuyển sang kiểm bộ đề và chi lũy kế mỗi tuần. Đến ngày 60, nếu chi vượt 12 triệu, hoãn tuyển và cắt lượt lặp. Dừng lượt mới ngay khi xuất hiện lỗi nghiêm trọng hoặc chi chạm 18 triệu. Đến ngày 90, chỉ xét Mức 1 khi có ít nhất 600 ca, 0 lỗi nghiêm trọng, ≥95% hồ sơ đầy đủ và chi dưới trần.
