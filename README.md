@@ -110,11 +110,13 @@ Giờ tính từ lúc bắt đầu buổi; theo tài liệu CS9 là 09:00–13:0
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai, "1 việc" là gì -->
-- Nguồn số liệu: <!-- Điền: "Dự án của nhóm" hoặc "Đề bài 1 · SổSạch" / "Đề bài 2 · ChấmNhanh" / "Đề bài 3 · ShopViết" -->
+- Họ và tên: Nguyễn Văn Tuấn
+- Mã học viên: 2A202604121
+- Lớp: L3B - Track 1
+- Sản phẩm AI: Shuttle AI cung cấp cho tổ vận hành một hồ sơ có log, kết quả và ngoại lệ cho mỗi ca mô phỏng trên tuyến nội khu cố định.
+- Nguồn số liệu: Dự án của nhóm, tiếp nối bài cá nhân ngày 23. Các số ngày 23 là ước lượng lập kế hoạch. [Chi phí và mức tự động](https://github.com/tuannguyen-cell/K5-Track1-Day23-2A202604121-NguyenVanTuan-AI-Product-Roadmap/blob/main/ngay-23/2-muc-tu-dong.md) · [Cổng và lịch rà soát](https://github.com/tuannguyen-cell/K5-Track1-Day23-2A202604121-NguyenVanTuan-AI-Product-Roadmap/blob/main/ngay-23/4-ra-soat.md).
+
+**Phạm vi tính.** Thử ở Mức 0 trong 90 ngày với trần 18 triệu đồng. Sheet 1–5 khảo sát phương án sau khi đạt Mức 2, với mỗi tổ là một khách nội bộ và CAC là chi phí tiếp nhận tổ. Giả định 45 triệu đồng là ngân sách mô hình gồm cả pilot, chưa được phê duyệt. Sheet 6 đánh giá riêng một tổ qua giờ công tái sử dụng. Các kết quả tài chính là dự báo; việc nâng mức còn phụ thuộc bộ thử và xác nhận của trưởng an toàn.
 
 | Phần | Ở đâu |
 |---|---|
